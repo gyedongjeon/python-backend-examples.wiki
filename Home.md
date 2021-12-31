@@ -8,6 +8,8 @@
 
 - [File Upload Example](https://github.com/taptorestart/python-examples/tree/main/flask/flask_file_upload)
 
+- [File Ajax Example](https://github.com/taptorestart/python-examples/tree/main/flask/flask_ajax)
+
 ## Django
 
 - [Django Celery Worker](https://github.com/taptorestart/python-examples/tree/main/django/django_celery_worker)
