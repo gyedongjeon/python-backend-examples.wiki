@@ -14,6 +14,8 @@
 
 - [Django Celery Worker](https://github.com/taptorestart/python-examples/tree/main/django/django_celery_worker)
 
+- [Django pytest with bakery](https://github.com/taptorestart/python-examples/tree/main/django/django_pytest_with_bakery)
+
 ## Docker
 
 - [Docker Cron Example](https://github.com/taptorestart/python-examples/tree/main/docker/docker_cron)
